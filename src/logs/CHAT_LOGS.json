@@ -1,0 +1,32 @@
+[
+  {
+    "timestamp": "2026-03-16T16:59:15.345174",
+    "user": "Tell all the products from all category",
+    "assistant": "(['Index', 'Name', 'Description', 'Brand', 'Category', 'Price', 'Currency', 'Stock', 'EAN', 'Color', 'Size', 'Availability', 'Internal ID'], [])",
+    "sources": null
+  },
+  {
+    "timestamp": "2026-03-16T17:01:42.784653",
+    "user": "Galgotias University",
+    "assistant": "Not found.",
+    "sources": null
+  },
+  {
+    "timestamp": "2026-03-16T17:04:23.811169",
+    "user": "uploads/_page_10_Picture_7.jpeg",
+    "assistant": "Not found.",
+    "sources": null
+  },
+  {
+    "timestamp": "2026-03-16T17:06:46.101187",
+    "user": "uploads/_page_66_Picture_0.jpeg",
+    "assistant": "Not found.",
+    "sources": null
+  },
+  {
+    "timestamp": "2026-03-16T17:09:37.624213",
+    "user": "Google was discovered in",
+    "assistant": "Google was mentioned in Text Chunk [832] as exerting significant market power over services on their respective platforms.",
+    "sources": null
+  }
+]

@@ -1,0 +1,8 @@
+.venv
+data
+src/vectorstore/*.faiss
+src/vectorstore/*.json
+image.index
+src/vectorstore/index_metadata.json
+src/retrieval/image_queries.jsonl
+src/image_processing/processed_images/
